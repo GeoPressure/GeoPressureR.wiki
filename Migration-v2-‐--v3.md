@@ -17,9 +17,21 @@ This is a guide to migrate your code from GeoPressureR v2 to v3
 
 ## Update your package
 
+### Folder structure
+It is probably better to start from the new exisitng folder structure and delete the old one. Most of the script and functions have changed. 
+You can keep the raw data and move them in their new folder
+- `data/0_PAM` -> `data/raw-tag`
+- `data/1_pressure/labels` -> `data/tag-label`
+- `data/2_light/labels` -> `data/twilight-label`
 
-
-Script to convert label file
+### Convert tag labels
+Here is a script to convert label file
 https://gist.github.com/Rafnuss/caffd26b01d87faee2783cea8fc0d4ac
+
+### Edit `config.yml`
+`config.yml` essentially replace `data/gpr_settings.xlsx`. It is now located in the project folder.
+
+### Analysis
+It is probably better to start from the new analysis file and delete the old R script. 
 
 
