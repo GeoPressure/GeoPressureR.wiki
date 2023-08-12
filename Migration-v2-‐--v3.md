@@ -30,6 +30,8 @@ https://gist.github.com/Rafnuss/caffd26b01d87faee2783cea8fc0d4ac
 
 ### Edit `config.yml`
 `config.yml` essentially replace `data/gpr_settings.xlsx`. It is now located in the project folder.
+Here is the start of a code to extract the information. A manual editing is required after
+https://gist.github.com/Rafnuss/5203851b463d7d13c7f36e08587c83bc
 
 ### Analysis
 It is probably better to start from the new analysis file and delete the old R script. 
