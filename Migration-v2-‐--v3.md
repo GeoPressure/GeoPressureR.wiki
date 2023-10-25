@@ -41,3 +41,8 @@ https://gist.github.com/Rafnuss/5203851b463d7d13c7f36e08587c83bc
 It is probably better to start from the new analysis file and delete the old R script. In the new structure, we seperate script to edit the label and config file from a script that runs the code and produce the results: [`geopressure.R`](https://github.com/Rafnuss/GeoPressureTemplate/blob/v3/analysis/geopressure.R).
 
 
+## Keep v2
+To use v2, you need to install the branch v2
+```
+remotes::install_github("Rafnuss/GeoPressureR@v2")
+```
