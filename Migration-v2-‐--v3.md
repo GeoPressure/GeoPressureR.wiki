@@ -44,5 +44,5 @@ It is probably better to start from the new analysis file and delete the old R s
 ## Keep v2
 To use v2, you need to install the branch v2
 ```
-remotes::install_github("Rafnuss/GeoPressureR@v2")
+remotes::install_github("Rafnuss/GeoPressureR@v2.8-beta")
 ```
